@@ -22,7 +22,8 @@ Shared styles are in `assets/site.css`. Logos, the favicon and the social share 
    - `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `CNAME` for `www` → `mgw-strategic-partners.github.io`
 4. Once the domain check passes, tick **Enforce HTTPS**.
-5. Add the site to Google Search Console and submit `https://www.mgwstrategicpartners.com/sitemap.xml`.
+5. In every page's `<head>`, change the `og:image` and `twitter:image` URLs from `https://mgw-strategic-partners.github.io/mgw-website/` to `https://www.mgwstrategicpartners.com/`, so link previews use the real domain.
+6. Add the site to Google Search Console and submit `https://www.mgwstrategicpartners.com/sitemap.xml`.
 
 ## Before going live
 
