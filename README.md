@@ -29,7 +29,6 @@ Shared styles are in `assets/site.css`. Logos, the favicon and the social share 
 Replace these placeholders:
 
 - `contact.html`: calendar link, email address, reply time `[2]`, and the form's `action` (for example a Formspree endpoint). Then change the button to `type="submit"`.
-- `about.html`: Matt's background, founding story, industries, regions/team size, and specialist network.
 - `approach.html`: durations `[X] weeks`, starting price, client revenue range, specialist operators.
 - `services.html`: `[specialist sales partner, to confirm]`.
 
