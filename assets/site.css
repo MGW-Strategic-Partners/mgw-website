@@ -1,0 +1,13 @@
+/* MGW Strategic Partners: shared site styles. Most layout lives inline so each section maps to a Squarespace-style block. */
+
+:root{--paper:#FFFFFF;--ink:#1E2A3B;--gold:#C39A3E;--gold-text:#8A6A22;color-scheme:light}
+body{background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}
+a{color:var(--gold-text)}a:hover{color:#6B5119}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.pg svg{max-width:100%;height:auto}
+h1,h2,h3{text-wrap:balance}
+@media (max-width:640px){.pg h1{font-size:38px!important}.pg h2{font-size:30px!important}}
+html,body{margin:0;padding:0}
+*,*::before,*::after{box-sizing:border-box}
+img{max-width:100%}
+
